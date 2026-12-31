@@ -3,3 +3,7 @@
   hosts: all
   roles:
     - role: '{{ playbook_dir }}'
+  tasks:
+    - name: Run curl
+      ansible.builtin.command: curl --version  # noqa: command-instead-of-module
+      changed_when: false
